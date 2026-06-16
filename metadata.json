@@ -1,0 +1,8 @@
+{
+  "name": "Aero-Cryo Simulator",
+  "description": "A vibrant interactive simulator featuring fully synthesized dense pink neon snowflake flurries and dense polychromatic helium balloons with sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
